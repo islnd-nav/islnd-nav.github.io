@@ -480,6 +480,141 @@ a.card:hover {
   box-shadow: var(--shadow-bar);
 }
 
+/* ——— Features ——— */
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.stat {
+  border-width: 1px;
+  border-radius: 22px;
+  padding: 20px 24px;
+  background: var(--card);
+}
+
+.stat > strong {
+  display: block;
+  font-size: 2.5rem;
+  line-height: 1;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+
+.stat > span {
+  display: block;
+  margin-top: 8px;
+  color: var(--muted-foreground);
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}
+
+.feature-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 32px;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}
+
+.feature-nav a {
+  border-width: 1px;
+  border-radius: 9999px;
+  padding: 6px 14px;
+  background: var(--card);
+  color: var(--muted-foreground);
+}
+
+.feature-nav a:hover {
+  color: var(--foreground);
+}
+
+.feature-section {
+  margin-top: 72px;
+  scroll-margin-top: 24px;
+}
+
+.feature-section h2 {
+  font-size: 1.875rem;
+  line-height: 2.25rem;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+
+.feature-section .lead {
+  max-width: 42rem;
+  margin-top: 8px;
+  color: var(--muted-foreground);
+}
+
+.feature-section .cards,
+.feature-section .stores,
+.command-groups {
+  margin-top: 24px;
+}
+
+/* The / commands, by group, each with its icon (npm run sync writes them), in balanced columns. */
+.command-groups {
+  column-gap: 16px;
+}
+
+.command-group {
+  break-inside: avoid;
+  margin-bottom: 16px;
+  border-width: 1px;
+  border-radius: 22px;
+  padding: 20px 24px;
+  background: var(--card);
+}
+
+.command-group h3 {
+  color: var(--muted-foreground);
+  font-size: 0.75rem;
+  line-height: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.command-group ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.command-group li {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border-width: 1px;
+  border-radius: 9999px;
+  padding: 5px 12px 5px 10px;
+  background: var(--background);
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}
+
+.command-group li svg {
+  flex-shrink: 0;
+  width: 16px;
+  height: 16px;
+  color: var(--muted-foreground);
+}
+
+.command-group li.not-firefox {
+  border-style: dashed;
+}
+
+.commands-note {
+  color: var(--muted-foreground);
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}
+
 /* ——— FAQ ——— */
 
 .faq {
@@ -1204,6 +1339,14 @@ a.card:hover {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
+  .command-groups {
+    columns: 2;
+  }
+
+  .cards.four {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .settings-card {
     padding: 24px;
   }
@@ -1231,9 +1374,19 @@ a.card:hover {
   }
 }
 
+@media (min-width: 768px) {
+  .stats {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
 @media (min-width: 1024px) {
   .cards.features {
     grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .cards.four {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 }
 

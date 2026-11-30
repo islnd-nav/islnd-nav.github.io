@@ -4,11 +4,11 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Features — Islnd floating browser bar</title>
-    <meta name="description" content="Address and search, history suggestions, / commands, navigation buttons and privacy: everything the Islnd browser extension does.">
+    <meta name="description" content="Address and search, history suggestions, / commands, buttons and links of your own, shortcuts, screenshots and privacy: everything the Islnd browser extension does.">
     <meta name="author" content="GetApp.it">
     <meta property="og:site_name" content="Islnd">
     <meta property="og:title" content="Features — Islnd floating browser bar">
-    <meta property="og:description" content="Address and search, history suggestions, / commands, navigation buttons and privacy: everything the Islnd browser extension does.">
+    <meta property="og:description" content="Address and search, history suggestions, / commands, buttons and links of your own, shortcuts, screenshots and privacy: everything the Islnd browser extension does.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://islnd.getapp.it/features">
     <meta name="twitter:card" content="summary">
@@ -44,21 +44,123 @@
         <div class="page-title">
           <p class="eyebrow">Features</p>
           <h1>Everything in one small bar.</h1>
-          <p class="intro">Islnd replaces trips to the browser's toolbar with a bar that floats at the bottom of every page.</p>
+          <p class="intro">Islnd replaces trips to the browser's toolbar with a bar that floats at the bottom of every page: address, search, history, commands, buttons and links, all from the keyboard or a click.</p>
         </div>
-        <div class="cards features">
-          <article class="card"><h2>Address &amp; search</h2><p>Click the domain or press ⌘L (Ctrl+L on Windows and Linux). Type a URL or a search: it uses your browser's default search engine.</p></article>
-          <article class="card"><h2>History suggestions</h2><p>Up to 10 matching pages from your history, with favicon, title and full address. ↓ ↑ to pick, ↩ to open, ⌘↩ in a new tab.</p></article>
-          <article class="card"><h2>/ commands</h2><p>Type / to run quick commands such as copy URL, screenshot, full page screenshot, close other tabs and minimize Islnd.</p></article>
-          <article class="card"><h2>Buttons you choose</h2><p>Back, forward, reload, home and new tab to start with; add close tab, bookmark, screenshot, commands and more, or your own links, up to 8, in the order you like.</p></article>
-          <article class="card"><h2>Stays out of the way</h2><p>Islnd slides away when you scroll down and comes back when you scroll up or move the mouse to the bottom of the window.</p></article>
-          <article class="card"><h2>Private by design</h2><p>History is read only inside the browser. Favicons come from the browser's cache, so Islnd makes no requests to the sites you visit.</p></article>
+        <div class="stats">
+          <div class="stat"><strong><span data-count="commands">42</span></strong><span>commands, typed after /</span></div>
+          <div class="stat"><strong><span data-count="buttons">15</span></strong><span>buttons to choose from, up to <span data-count="bar">8</span> in the bar</span></div>
+          <div class="stat"><strong><span data-count="links">20</span></strong><span>links of your own, each with a shortcut</span></div>
+          <div class="stat"><strong>0</strong><span>data sent anywhere: no account, no analytics</span></div>
         </div>
-        <div class="stores wide">
+        <nav class="feature-nav" aria-label="Features">
+          <a href="#address">Address &amp; history</a>
+          <a href="#commands">Commands</a>
+          <a href="#buttons">Buttons</a>
+          <a href="#links">Links</a>
+          <a href="#keyboard">Keyboard</a>
+          <a href="#screenshots">Screenshots</a>
+          <a href="#out-of-the-way">Out of the way</a>
+          <a href="#settings">Settings</a>
+          <a href="#privacy">Privacy</a>
+        </nav>
+        <section class="feature-section" id="address">
+          <h2>Address, search and history</h2>
+          <p class="lead">The address bar, on the page you are reading.</p>
+          <div class="cards three">
+            <article class="card"><h3>⌘L, on every web page</h3><p>Click the domain or press ⌘L (Ctrl+L on Windows and Linux), even while typing in an embedded editor. Type an address or a search: it uses your browser's default search engine.</p></article>
+            <article class="card"><h3>History suggestions</h3><p>Up to 10 pages of your history as you type, best matches first: github.com for “git”. ↓ ↑ to pick, ↩ to open, ⌘↩ in a new tab.</p></article>
+            <article class="card"><h3>The tab's own favicon</h3><p>The bar shows the site's favicon as the tab does, and follows it when it changes, unread counters included.</p></article>
+          </div>
+        </section>
+        <section class="feature-section" id="commands">
+          <h2>/ commands</h2>
+          <p class="lead">Type / or press ↓, then pick one of <span data-count="commands">42</span> commands, filtered as you type: /dup finds Duplicate tab, /zoom the three zoom commands.</p>
+          <!-- commands:begin -->
+          <div class="command-groups">
+            <section class="command-group"><h3>Tabs</h3><ul><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14"/><path d="M5 12h14"/></svg>New tab</li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 9h8a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2h-8a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2z"/><path d="M16 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h2"/></svg>Duplicate tab</li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3.5h6"/><path d="M10 3.5v5.5l-3 4.5h10l-3-4.5V3.5"/><path d="M12 13.5v7"/></svg>Pin tab</li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M16 10l4 4"/><path d="M20 10l-4 4"/></svg>Mute tab</li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 14L4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></svg>Reopen closed tab</li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10"/><path d="M17 7L7 17"/></svg>Close tab</li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><path d="M9.5 9.5l5 5"/><path d="M14.5 9.5l-5 5"/></svg>Close other tabs</li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-8 8"/><path d="M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/></svg>Move tab to new window</li><li class="not-firefox" title="Not in Firefox"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><path d="M12 4v16"/></svg>Add tab to split view</li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 7l-5 5 5 5"/><path d="M11 7l-5 5 5 5"/></svg>Previous tab</li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l5 5-5 5"/><path d="M13 7l5 5-5 5"/></svg>Next tab</li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><path d="M11 4v5h10"/><path d="M7.5 14.5h8"/><path d="M13 12l2.5 2.5-2.5 2.5"/></svg>Go to tab</li></ul></section>
+            <section class="command-group"><h3>Copy</h3><ul><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3.5h6v3.5H9z"/><path d="M9 5.25H7a2 2 0 0 0-2 2V19a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7.25a2 2 0 0 0-2-2h-2"/></svg>Copy URL</li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 3.5l1.9 4.6 4.6 1.9-4.6 1.9-1.9 4.6-1.9-4.6L4 10l4.6-1.9z"/><path d="M18 14.5l.9 2.1 2.1.9-2.1.9-.9 2.1-.9-2.1-2.1-.9 2.1-.9z"/></svg>Copy clean URL</li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.66 0l3-3a4 4 0 0 0-5.66-5.66l-1 1"/><path d="M14 10a4 4 0 0 0-5.66 0l-3 3a4 4 0 0 0 5.66 5.66l1-1"/></svg>Copy link</li></ul></section>
+            <section class="command-group"><h3>Navigation</h3><ul><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 18l-6-6 6-6"/></svg>Back</li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 18l6-6-6-6"/></svg>Forward</li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.35-5.65L20 8.5"/><path d="M20 3.5v5h-5"/></svg>Reload</li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.35-5.65L20 8.5"/><path d="M20 3.5v5h-5"/><path d="M12.5 8l-2.5 4h4l-2.5 4"/></svg>Hard reload</li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 11.5L12 4l8.5 7.5"/><path d="M6 10v10h12V10"/><path d="M10 20v-5.5h4V20"/></svg>Home</li></ul></section>
+            <section class="command-group"><h3>Page</h3><ul><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 17a6.5 6.5 0 1 0 0-13a6.5 6.5 0 1 0 0 13z"/><path d="M20 20l-4.9-4.9"/><path d="M10.5 8v5"/><path d="M8 10.5h5"/></svg>Zoom in</li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 17a6.5 6.5 0 1 0 0-13a6.5 6.5 0 1 0 0 13z"/><path d="M20 20l-4.9-4.9"/><path d="M8 10.5h5"/></svg>Zoom out</li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 17a6.5 6.5 0 1 0 0-13a6.5 6.5 0 1 0 0 13z"/><path d="M20 20l-4.9-4.9"/></svg>Reset zoom</li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9V4h10v5"/><path d="M7 17H5a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-2"/><path d="M7 14h10v6H7z"/></svg>Print</li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8.5a2 2 0 0 1 2-2h2l1.5-2h5l1.5 2h2a2 2 0 0 1 2 2V18a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/><path d="M8.5 13a3.5 3.5 0 1 0 7 0a3.5 3.5 0 1 0-7 0"/></svg>Screenshot</li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3.5h10a1.5 1.5 0 0 1 1.5 1.5v14a1.5 1.5 0 0 1-1.5 1.5H7A1.5 1.5 0 0 1 5.5 19V5A1.5 1.5 0 0 1 7 3.5z"/><path d="M12 7.5v9"/><path d="M9.5 10L12 7.5l2.5 2.5"/><path d="M9.5 14l2.5 2.5 2.5-2.5"/></svg>Full page screenshot</li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 11l5-5 5 5"/><path d="M7 18l5-5 5 5"/></svg>Scroll to top</li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 6l5 5 5-5"/><path d="M7 13l5 5 5-5"/></svg>Scroll to bottom</li></ul></section>
+            <section class="command-group"><h3>Bookmarks</h3><ul><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z"/></svg>Bookmark page</li></ul></section>
+            <section class="command-group"><h3>Browser</h3><ul><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><path d="M3 9h18"/></svg>New window</li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11h18"/><path d="M5.5 11l2-6h9l2 6"/><path d="M4.5 16.5a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0-5 0"/><path d="M14.5 16.5a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0-5 0"/><path d="M9.5 16.5h5"/></svg>New private window</li><li class="not-firefox" title="Not in Firefox"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.35-5.65L4 8.5"/><path d="M4 3.5v5h5"/><path d="M12 8v4.5l3 2"/></svg>History</li><li class="not-firefox" title="Not in Firefox"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg>Downloads</li><li class="not-firefox" title="Not in Firefox"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10v16l-5-4-5 4z"/></svg>Bookmarks</li><li class="not-firefox" title="Not in Firefox"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6v6H4z"/><path d="M14 4h6v6h-6z"/><path d="M4 14h6v6H4z"/><path d="M17 14v6"/><path d="M14 17h6"/></svg>Extensions</li><li class="not-firefox" title="Not in Firefox"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9"/><path d="M17 7h3"/><path d="M15 5v4"/><path d="M4 17h3"/><path d="M11 17h9"/><path d="M9 15v4"/></svg>Browser settings</li></ul></section>
+            <section class="command-group"><h3>Islnd</h3><ul><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8.5h10a3.5 3.5 0 0 1 0 7H7a3.5 3.5 0 0 1 0-7z"/></svg>Islnd settings</li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h5.5"/><path d="M6 9l3 3-3 3"/><path d="M21 12h-5.5"/><path d="M18 9l-3 3 3 3"/></svg>Minimize Islnd</li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8.5h10a3.5 3.5 0 0 1 0 7H7a3.5 3.5 0 0 1 0-7z"/><path d="M4 4l16 16"/></svg>Hide Islnd</li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 15h10a2.5 2.5 0 0 1 0 5H7a2.5 2.5 0 0 1 0-5z"/><path d="M12 11V4"/><path d="M8.5 7.5L12 4l3.5 3.5"/></svg>Move Islnd to top</li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>Switch to dark theme</li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18"/><path d="M10.6 6.1A9.8 9.8 0 0 1 12 6c5 0 8.5 4 9.5 6a12.6 12.6 0 0 1-2.4 3.2"/><path d="M6.6 6.6C4.6 7.9 3.2 10 2.5 12c1 2 4.5 6 9.5 6a9.6 9.6 0 0 0 5.4-1.6"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg>Hide on this site</li></ul></section>
+          </div>
+          <p class="commands-note">Turn off the ones you never use, put them in your order, or start from a preset. Dashed: not in Firefox, which has 36.</p>
+          <!-- commands:end -->
+        </section>
+        <section class="feature-section" id="buttons">
+          <h2>Buttons you choose</h2>
+          <p class="lead">The bar shows the buttons you want, where you want them.</p>
+          <div class="cards three">
+            <article class="card"><h3>Up to <span data-count="bar">8</span>, in your order</h3><p>Back, forward, reload, home and new tab to start with. Add close tab, reopen closed tab, duplicate tab, go to tab, copy URL, screenshot, scroll to top and more, left or right of the address.</p></article>
+            <article class="card"><h3>Your links as buttons</h3><p>Paste an address: it becomes a button with the site's favicon. A click opens the page, ⌘-click opens it in a new tab.</p></article>
+            <article class="card"><h3>Buttons that know the page</h3><p>Bookmark page fills its star on a bookmarked page, Theme shows the moon or the sun, Commands opens the / list.</p></article>
+          </div>
+        </section>
+        <section class="feature-section" id="links">
+          <h2>Your links</h2>
+          <p class="lead">The pages you open every day, one / away.</p>
+          <div class="cards three">
+            <article class="card"><h3>Up to <span data-count="links">20</span> links</h3><p>Paste an address: the link gets the page's title and favicon, read from the site. Rename it, move it, remove it.</p></article>
+            <article class="card"><h3>Found by name or site</h3><p>Type /git to find GitHub, or the name you gave it. ↩ opens it in the tab, ⌘↩ in a new tab.</p></article>
+            <article class="card"><h3>A shortcut for each</h3><p>Give a link its own shortcut, such as ⌥⌘G, and open it from any page without the list.</p></article>
+          </div>
+        </section>
+        <section class="feature-section" id="keyboard">
+          <h2>Keyboard first</h2>
+          <p class="lead">Every action has a key, and you choose most of them.</p>
+          <div class="cards three">
+            <article class="card"><h3>⌘L opens Islnd</h3><p>Press it again, or Esc, to close. The toolbar icon does the same.</p></article>
+            <article class="card"><h3>Shortcuts for any command</h3><p>Each command without a browser shortcut can have one of Islnd's: ⇧⌘L Minimize, ⇧⌘S Screenshot, ⌥⇧⌘C Copy URL, ⌥⌘W Close other tabs, ⇧⌘K Move Islnd.</p></article>
+            <article class="card"><h3>Arrows, Tab and Enter</h3><p>↓ ↑ open the commands and move through the lists; ↩ runs or opens, ⌘↩ opens in a new tab, Esc closes.</p></article>
+          </div>
+        </section>
+        <section class="feature-section" id="screenshots">
+          <h2>Screenshots</h2>
+          <p class="lead">The page as you see it, or all of it.</p>
+          <div class="cards three">
+            <article class="card"><h3>Visible or full page</h3><p>Screenshot takes what is on screen; Full page screenshot scrolls the page by itself and joins the pieces.</p></article>
+            <article class="card"><h3>Clean pictures</h3><p>Islnd is never in the picture, and fixed headers or cookie banners appear only once, at the top.</p></article>
+            <article class="card"><h3>Copy or save</h3><p>The picture opens in a tab with Copy and Save, a PNG named after the site and the time. The latest ten stay on this device only.</p></article>
+          </div>
+        </section>
+        <section class="feature-section" id="out-of-the-way">
+          <h2>Stays out of the way</h2>
+          <p class="lead">There when you need it, gone when you read.</p>
+          <div class="cards four">
+            <article class="card"><h3>Slides away</h3><p>It hides as you scroll down and comes back when you scroll up or move the mouse to the edge of the window.</p></article>
+            <article class="card"><h3>Minimize or hide</h3><p>Shrink it to a small circle with the site's favicon, or hide it until you press ⌘L.</p></article>
+            <article class="card"><h3>Your look</h3><p>Top or bottom, three sizes, the width you like, and a light, dark or automatic theme.</p></article>
+            <article class="card"><h3>Not on every site</h3><p>Exclude the sites where you do not want it: Hide on this site does it from the bar, at once.</p></article>
+          </div>
+        </section>
+        <section class="feature-section" id="settings">
+          <h2>Settings that travel</h2>
+          <p class="lead">Set it up once.</p>
+          <div class="cards three">
+            <article class="card"><h3>Presets</h3><p>Essentials for a short list of commands, All for every one, or your own order.</p></article>
+            <article class="card"><h3>Export and import</h3><p>Every setting in a readable JSON file, to keep or to pass on, with Undo right after an import.</p></article>
+            <article class="card"><h3>Synced with your browser</h3><p>When your browser syncs its settings, Islnd's come along to your other devices.</p></article>
+          </div>
+        </section>
+        <section class="feature-section" id="privacy">
+          <h2>Private by design</h2>
+          <p class="lead">Islnd works inside your browser and keeps what it reads there.</p>
+          <div class="cards three">
+            <article class="card"><h3>History stays in the browser</h3><p>Suggestions are read inside the browser and shown only to you.</p></article>
+            <article class="card"><h3>No requests to the sites you visit</h3><p>Favicons come from the browser itself. Islnd reaches a site only when you add a link, to read its title and favicon.</p></article>
+            <article class="card"><h3>No account, no analytics, no ads</h3><p>Nothing to sign up for, and nothing sent anywhere.</p></article>
+          </div>
+        </section>
+        <section class="feature-section" id="get">
+          <h2>Get Islnd</h2>
+          <p class="lead">For Chrome, Edge and the other Chromium-based browsers, and for Firefox 140 or later.</p>
+        <div class="stores">
           <span class="store soon" aria-disabled="true"><img src="/logos/chrome.svg" alt="">Chrome<small>· Coming soon</small></span>
           <a class="store" href="https://addons.mozilla.org/it/firefox/addon/islnd/" target="_blank" rel="noopener"><img src="/logos/firefox.svg" alt="">Add to Firefox<small>· Firefox Add-ons</small></a>
           <a class="store" href="https://microsoftedge.microsoft.com/addons/detail/islnd/hhejfaknnjenognigdjfdncecgknjoaa" target="_blank" rel="noopener"><img src="/logos/edge.svg" alt="">Add to Edge<small>· Edge Add-ons</small></a>
         </div>
+        </section>
       </main>
       <footer class="footer">
         <div class="footer-inner">
