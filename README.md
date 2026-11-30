@@ -8,17 +8,16 @@ It works in any Chromium-based browser that supports Manifest V3 extensions, and
 
 ## Installation
 
-In a Chromium-based browser:
+Install Islnd from your browser's store: the [Chrome Web Store](https://chromewebstore.google.com/detail/maccdmlcmmbmnbnpcddoglkjmkkidiea) for Chrome and the other Chromium-based browsers, [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/islnd/hhejfaknnjenognigdjfdncecgknjoaa) for Edge, [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/islnd/) for Firefox. The browser keeps it up to date, and tabs that are already open get Islnd straight away, without reloading them.
+
+Or, in a Chromium-based browser, by hand:
 
 1. Download the zip of the [latest release](https://github.com/islnd-nav/islnd-nav.github.io/releases/latest) and unzip it.
 2. Open the browser's extensions page: type `chrome://extensions` in the address bar (Chromium-based browsers accept this address even when they use their own name for it).
 3. Turn on **Developer mode**.
 4. Click **Load unpacked** and choose the unzipped folder.
-5. Tabs that are already open get Islnd straight away, without reloading them.
 
-To update Islnd, unzip a newer release into the same folder and click the reload icon on the extension's card in the extensions page.
-
-In Firefox, install Islnd from its page on [addons.mozilla.org](https://addons.mozilla.org/firefox/addon/islnd/): Firefox installs only extensions signed by Mozilla. Tabs that are already open get Islnd straight away there too.
+To update Islnd, unzip a newer release into the same folder and click the reload icon on the extension's card in the extensions page. Firefox installs only extensions signed by Mozilla: there, only from its store.
 
 ## Usage
 
